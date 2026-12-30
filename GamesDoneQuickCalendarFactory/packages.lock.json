@@ -10,12 +10,12 @@
       },
       "Google.Apis.Calendar.v3": {
         "type": "Direct",
-        "requested": "[1.78.0.4320, )",
-        "resolved": "1.78.0.4320",
-        "contentHash": "46BVrrCws0muRQ+ws6nu+v3ao/Xm4tx6CVmR9l+NIAVImfqM5e3dLDdG6eeWiDVJy6HVotmGh0p8BSipnkBkVw==",
+        "requested": "[1.79.0.4358, )",
+        "resolved": "1.79.0.4358",
+        "contentHash": "0f43tIpLSGYqRUI51inWv4/KR5KyXjSQVqY63iM3xJQl19CTvDP6lUB4b/tqfg9UTZ3myB2jvXm6NDPfxlC+LA==",
         "dependencies": {
-          "Google.Apis": "1.78.0",
-          "Google.Apis.Auth": "1.78.0"
+          "Google.Apis": "1.79.0",
+          "Google.Apis.Auth": "1.79.0"
         }
       },
       "Ical.Net": {
@@ -35,7 +35,7 @@
       },
       "Microsoft.Extensions.Hosting.WindowsServices": {
         "type": "Direct",
-        "requested": "[8.0.*, 9.0.0)",
+        "requested": "[*, 9.0.0)",
         "resolved": "8.0.1",
         "contentHash": "5p0tjMDpr8tgzjBdu9Rzk8lUU/PaR1D3Us52XZypl85QTxfAjthR1+YywB3GsGc+FOZWdpuEDsV8kZisEC2Hng==",
         "dependencies": {
@@ -44,9 +44,9 @@
       },
       "NodaTime": {
         "type": "Direct",
-        "requested": "[3.3.7, )",
-        "resolved": "3.3.7",
-        "contentHash": "4Rc3zup1sZqtlcgkWZOsjoVbhm+RkDvxrFDJfIxi7nr32ZgzVW+zCTBr827+KG/4r5owpchUjqx8tO4K2ZtpOw=="
+        "requested": "[3.3.9, )",
+        "resolved": "3.3.9",
+        "contentHash": "m7Ojjtg/95dhIeWe6Jz69xZs8aE7+3LM8c2V5wpChaug+3EO83uhC6cIitA8wqDeyYTauaNUW45p0xO9c8q0DA=="
       },
       "RuntimeUpgradeNotifier": {
         "type": "Direct",
@@ -65,9 +65,9 @@
       },
       "Unfucked": {
         "type": "Direct",
-        "requested": "[0.0.1-beta.64, )",
-        "resolved": "0.0.1-beta.64",
-        "contentHash": "JlfaX5aIm/mWg+sUA9k843ZIcy5G2U7c6t9BrQpv3Y+rGu4cU/GQCiLRRk76m+0jyogENbr73jH51VDbz9lRZw=="
+        "requested": "[0.0.1-beta.68, )",
+        "resolved": "0.0.1-beta.68",
+        "contentHash": "pAHcIixF2mxAoeW8O0lWbG26eWsT2itdRpI37JXBDSnP6ixGiySdCYXG7KFpGgQA+rveh6UOL8wM/O+rW4bRkw=="
       },
       "Unfucked.DateTime": {
         "type": "Direct",
@@ -89,11 +89,11 @@
       },
       "Unfucked.HTTP": {
         "type": "Direct",
-        "requested": "[0.0.1-beta.43, )",
-        "resolved": "0.0.1-beta.43",
-        "contentHash": "u9rFm8JHoyhSa8/K20Wm7ubiA0ATccyaWQMCqMCBKUxNE2CZ99HR+6+Nuw4jpFr+HKjxGTQcuYA528KqUOKY6w==",
+        "requested": "[0.0.1-beta.46, )",
+        "resolved": "0.0.1-beta.46",
+        "contentHash": "RR6Np+Cd1UT+wYXgJd1hRFxQVLRZuzxLmRxTnHhR5aJs31850w3qq14glx3GXMO8nwfn8YdTzXsGka8XUwqj6Q==",
         "dependencies": {
-          "Unfucked": "0.0.1-beta.63",
+          "Unfucked": "0.0.1-beta.68",
           "Unfucked.Caching": "0.0.1-beta.6"
         }
       },
@@ -109,26 +109,26 @@
       },
       "Google.Apis": {
         "type": "Transitive",
-        "resolved": "1.78.0",
-        "contentHash": "pKMYqVircLwkdWwTIkNlwJ8FlUNuG9ZqkmnyJ03vJ51j/Ph59+C/Cp4XWLj0NeeTH6LmLaScweJ3kw+kjZ+clg==",
+        "resolved": "1.79.0",
+        "contentHash": "ms8XFypzG6Vn0nUv2KsvuZgGE0StWTqawAfqGpne1yW2tVpqMt66FwaDt4+/9BqI2Mj6BBJOFpMYBa6pblPdiQ==",
         "dependencies": {
-          "Google.Apis.Core": "1.78.0"
+          "Google.Apis.Core": "1.79.0"
         }
       },
       "Google.Apis.Auth": {
         "type": "Transitive",
-        "resolved": "1.78.0",
-        "contentHash": "C+Jzd1tTqZ3/2wVi5Tlkcvqt/+o67/JHvXSZCy89CfhSRwL5bm1HsKbk1KM0sBKGc/RKC8Pr/FsG6n6OZO/MFA==",
+        "resolved": "1.79.0",
+        "contentHash": "4JVBWtmp9SZnR4azdP9hODgoJ+XC/jFSpCA71mVvjcyhQEBHh0X78gjAEYUf+Pa1ziy8Jgg8z95+/E2oUrOQdg==",
         "dependencies": {
-          "Google.Apis": "1.78.0",
-          "Google.Apis.Core": "1.78.0",
+          "Google.Apis": "1.79.0",
+          "Google.Apis.Core": "1.79.0",
           "System.Management": "7.0.2"
         }
       },
       "Google.Apis.Core": {
         "type": "Transitive",
-        "resolved": "1.78.0",
-        "contentHash": "rkiq62czYwim6XtS4GEI80zQMOHZbB8UqP3oeFcjvj8x5bUmdWagcT7oHQeQhMR1eq9tbmpvYvNy490iDvk6bQ==",
+        "resolved": "1.79.0",
+        "contentHash": "NyWtwuQ/Nao2Y477561Nc3IXvikX8S31DfXIB+8QldnBx1hni9Ivig9vitA3tWLf5l+ZZY0SEXtR/y/giHW+DQ==",
         "dependencies": {
           "Newtonsoft.Json": "13.0.4"
         }

@@ -14,7 +14,7 @@ internal sealed class ShieldsBadgeColorConverter: JsonConverter<ShieldsBadgeColo
 
     private static string? formatColor(ShieldsBadgeColor value) => value switch {
         ShieldsBadgeColorKeyword keyword           => Enum.GetName(keyword)!.ToLowerInvariant().Replace("_", string.Empty),
-        Color color                                => color.asRgbHexString,
+        Color color                                => color.rgbHexString,
         KnownColor { isCssColor: true } knownColor => Enum.GetName(knownColor)!.ToLowerInvariant(),
         KnownColor knownColor                      => formatColor(Color.FromKnownColor(knownColor)),
         string cssColor                            => cssColor,

@@ -31,6 +31,16 @@ public static class Extensions {
             Transparency = "transparent" // show me as available
         };
 
+        [Pure]
+        private bool EqualsFast(CalendarEvent? other) =>
+            other != null &&
+            calendarEvent.Uid == other.Uid &&
+            calendarEvent.Summary == other.Summary &&
+            calendarEvent.Location == other.Location &&
+            calendarEvent.Description == other.Description &&
+            calendarEvent.DtStart!.Value.Equals(other.DtStart!.Value) &&
+            calendarEvent.Duration!.Value.Equals(other.Duration!.Value, fucked: false);
+
     }
 
     /// <summary>
@@ -48,22 +58,8 @@ public static class Extensions {
         IUniqueComponentList<CalendarEvent> eventsA = a.Events;
         IUniqueComponentList<CalendarEvent> eventsB = b.Events;
 
-        if (eventsA.Count == eventsB.Count) {
-            return !eventsA.Where((eventA, i) => !eventA.EqualsFast(eventsB[i])).Any();
-        } else {
-            return false;
-        }
+        return eventsA.Count == eventsB.Count && !eventsA.Where((eventA, i) => !eventA.EqualsFast(eventsB[i])).Any();
     }
-
-    [Pure]
-    private static bool EqualsFast(this CalendarEvent a, CalendarEvent? b) =>
-        b != null &&
-        a.Uid == b.Uid &&
-        a.Summary == b.Summary &&
-        a.Location == b.Location &&
-        a.Description == b.Description &&
-        a.DtStart!.Value.Equals(b.DtStart!.Value) &&
-        a.Duration!.Value.Equals(b.Duration!.Value, fucked: false);
 
     extension(KnownColor knownColor) {
 
@@ -73,10 +69,10 @@ public static class Extensions {
 
     extension(Color color) {
 
-        public string asRgbHexString =>
-            color.R % 11 == 0 && color.G % 11 == 0 && color.B % 11 == 0
-                ? $"{color.R / 0x11:x1}{color.G / 0x11:x1}{color.B / 0x11:x1}"
-                : $"{color.R:x2}{color.G:x2}{color.B:x2}";
+        // The # prefix is optional: https://github.com/badges/shields/blob/master/badge-maker/README.md#colors
+        public string rgbHexString => color.R % 0x11 == 0 && color.G % 0x11 == 0 && color.B % 0x11 == 0
+            ? $"{color.R / 0x11:x1}{color.G / 0x11:x1}{color.B / 0x11:x1}"
+            : $"{color.R:x2}{color.G:x2}{color.B:x2}";
 
     }
 

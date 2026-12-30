@@ -1,3 +1,7 @@
+using GamesDoneQuickCalendarFactory.Data.Shields;
+using System.Drawing;
+using System.Text.Json;
+
 namespace Tests;
 
 public class BadgeTest {
@@ -85,6 +89,25 @@ public class BadgeTest {
         { "jrdq", "jrdq", "Japan Relief Done Quick" },
         { "agdq2011", "agdq 2011", "Awesome Games Done Quick 2011" },
         { "cgdq", "cgdq", "Classic Games Done Quick" }
+    };
+
+    [Theory, MemberData(nameof(badgeColorData))]
+    public void badgeColor(ShieldsBadgeColor input, string expected) {
+        JsonSerializerOptions options = new() { Converters = { new ShieldsBadgeColorConverter() } };
+
+        string actual = JsonSerializer.Serialize(input, options);
+        actual.Should().Be(expected);
+    }
+
+    public static TheoryData<ShieldsBadgeColor, string> badgeColorData => new() {
+        { ShieldsBadgeColorKeyword.SUCCESS, "\"success\"" },
+        { ShieldsBadgeColorKeyword.INACTIVE, "\"inactive\"" },
+        { ShieldsBadgeColorKeyword.BRIGHT_GREEN, "\"brightgreen\"" },
+        { Color.FromArgb(0xab, 0xc1, 0x23), "\"abc123\"" },
+        { Color.FromArgb(0xff, 0xaa, 0x00), "\"fa0\"" },
+        { KnownColor.Tomato, "\"tomato\"" },
+        { KnownColor.ControlText, "\"000\"" },
+        { "tomato", "\"tomato\"" }
     };
 
 }

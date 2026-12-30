@@ -20,6 +20,7 @@ public sealed class CalendarGenerator(IEventDownloader eventDownloader, State st
     /// </summary>
     /// <seealso cref="EventDownloader.TAG_BLACKLIST"/>
     /// <seealso cref="GdqRun.tags"/>
+    /// <seealso cref="GdqClient.getEventRuns(int)"/>
     private static readonly IReadOnlySet<string> HIDDEN_TAGS = new HashSet<string> {
         "online",
         "studio",
@@ -28,7 +29,9 @@ public sealed class CalendarGenerator(IEventDownloader eventDownloader, State st
         "science",
         "cw_lights",
         "cw_motion",
-        "speedrun"
+        "speedrun",
+        "new_addition",
+        "backup"
     }.Select(s => s.ToLowerInvariant()).ToFrozenSet(); // #50: preserve opener, finale, and bonus tags
 
     private readonly RetryOptions retryOptions = new() {

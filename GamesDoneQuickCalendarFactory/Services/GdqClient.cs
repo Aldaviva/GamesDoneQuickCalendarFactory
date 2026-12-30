@@ -80,7 +80,7 @@ public sealed class GdqClient: IGdqClient {
                     tags: run.tags.Select(s => s.ToLowerInvariant()).ToHashSet());
 
                 if (gameRun.tags.Remove("new_highlighted")) {
-                    gameRun.tags.AddAll("highlight", "new_addition");
+                    gameRun.tags.Add("highlight");
                 }
 
                 runs.Add(gameRun);
@@ -98,7 +98,7 @@ public sealed class GdqClient: IGdqClient {
 
     private static Person getPerson(GdqPerson person) => new(person.id, person.name);
 
-#pragma warning disable Ex0105 // undocumentable due to limits of static analyzer on async generator methods
+    #pragma warning disable Ex0105 // undocumentable due to limits of static analyzer on async generator methods
 
     private async IAsyncEnumerable<T> downloadAllPages<T>(Uri firstPageUrl, ValueHolderStruct<long>? resultsCount = null, [EnumeratorCancellation] CancellationToken ct = default) {
         ResponseEnvelope<T>? page;
@@ -115,6 +115,6 @@ public sealed class GdqClient: IGdqClient {
         }
     }
 
-#pragma warning restore Ex0105
+    #pragma warning restore Ex0105
 
 }

@@ -7,8 +7,8 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/download-artifact@v8.0.2'
         - 'actions/upload-artifact@v7.0.2'
-        - 'coverallsapp/github-action@v2.3.6'
-        - 'testspace-com/setup-testspace@v1.0.8'
+        - 'coverallsapp/github-action@v2.3.8'
+        - 'testspace-com/setup-testspace@v1.0.9'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -25,13 +25,13 @@ dependencies:
         commit: 'sha1-cf430e030ddbb5b0abf93d22962f4752f3646cd9'
         owner_id: 44036562
         repo_id: 192625955
-    'coverallsapp/github-action@v2.3.6':
-        ref: 'v2.3.6'
-        commit: 'sha1-648a8eb78e6d50909eff900e4ec85cab4524a45b'
+    'coverallsapp/github-action@v2.3.8':
+        ref: 'v2.3.8'
+        commit: 'sha1-8d6379e14d29928660c4ba802d8e85393440b329'
         owner_id: 16691566
         repo_id: 200696780
-    'testspace-com/setup-testspace@v1.0.8':
-        ref: 'v1.0.8'
-        commit: 'sha1-5fc620521eddeba83c1c0dd58f5a524adf474c93'
+    'testspace-com/setup-testspace@v1.0.9':
+        ref: 'v1.0.9'
+        commit: 'sha1-d83ac87e1507d22b8bc0eac128ca4059df9ef0ae'
         owner_id: 59180854
         repo_id: 273508159
